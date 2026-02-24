@@ -1,4 +1,9 @@
-## Hi there 👋
+## -_-_-_-_-_-_-_-_-_-_-_-_-_-_
+#### I am Mircea, a student fond of programming, currently in the 9th (out of the 12th) grades. 
+#### Languages:
+##### -C++
+##### -Java
+###### Currently studying algorithmic programming, but I would really like to study the protective programming (ethical hacking).
 
 <!--
 **Mirciok/Mirciok** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
