@@ -3,6 +3,7 @@
 #### Languages:
 ##### -C++
 ##### -Java
+##### -Bash 
 ###### Currently studying algorithmic programming, but I would really like to study the protective programming (ethical hacking).
 
 <!--
